@@ -2,6 +2,10 @@
 
 Undangan digital untuk berbagai acara: pernikahan, wisuda, sidang, ulang tahun, khitanan, syukuran, reuni, dan gathering kantor.
 
+![Beranda inBlue](docs/inblue.png)
+
+![Pilihan template](docs/inblue-template.png)
+
 ## Kegunaan
 
 - Satu tautan undangan berisi jam, tempat, dan peta.
